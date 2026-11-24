@@ -32,7 +32,7 @@ from git otherwise; older npm ignores it (npm 11 prints a warning).
 To update, run `install` again. Run it again too after upgrading or switching
 Node: the wrapper runs Zest with the Node that installed it.
 
-Full instructions: https://meetzest.com/docs/plugins/freebuff/
+Full instructions: https://meetzest.com/docs/plugins/freebuff/?utm_source=github.com&utm_medium=referral&utm_campaign=plugin-readme
 
 ## What it captures
 
