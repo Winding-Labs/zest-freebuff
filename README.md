@@ -29,8 +29,11 @@ you use Freebuff.
 `--allow-git=root` is needed from npm 12 on, which refuses packages fetched
 from git otherwise; older npm ignores it (npm 11 prints a warning).
 
-To update, run `install` again. Run it again too after upgrading or switching
-Node: the wrapper runs Zest with the Node that installed it.
+Zest updates itself: while Freebuff runs, Zest checks for a new release
+hourly and runs that release's `install` (one try a day), and the next
+Freebuff you start runs it (`ZEST_NO_AUTO_UPDATE=1` turns that off). To update now, run `install` again.
+Run it again too after upgrading or switching Node: the wrapper runs Zest with
+the Node that installed it.
 
 Full instructions: https://meetzest.com/docs/plugins/freebuff/?utm_source=github.com&utm_medium=referral&utm_campaign=plugin-readme
 

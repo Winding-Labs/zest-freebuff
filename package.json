@@ -1,6 +1,6 @@
 {
   "name": "zest-freebuff",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Zest for Freebuff — track sessions for standups and workflow insights",
   "type": "module",
   "bin": {
