@@ -61,7 +61,8 @@ All run from a terminal as `npx -y --allow-git=root github:Winding-Labs/zest-fre
 | `enable` / `disable` | Turn remote sync on or off |
 | `workspace` | View or switch workspace |
 | `privacy` | View or configure privacy redaction |
-| `ignore` / `unignore` | Stop or resume tracking the current folder |
+| `ignore` | Stop tracking the current folder in every agent on this computer, and delete the sessions Zest has from it within about an hour, for good |
+| `unignore` | Track the current folder again in every agent on this computer; within the hour, its sessions are kept |
 
 ## Notes
 
